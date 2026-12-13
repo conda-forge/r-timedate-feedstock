@@ -3,7 +3,7 @@
 
 package:
   name: r-timedate
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 7f5b8e294f9fdf977cb721e711a6fcd664e379ee1b0ddb4c733374940e0e4646
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
